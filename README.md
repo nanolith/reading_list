@@ -763,6 +763,7 @@ James A. Michener
 * ~~*Kent State* by James A. Michener~~
 * ~~*Sayonara* by James A. Michener~~
 * *Centennial* by James A. Michener
+* *The Source* by James A. Michener
 
 B.V. Larson (Undying Mercenaries Series)
 ----------------------------------------
