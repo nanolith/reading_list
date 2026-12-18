@@ -327,6 +327,7 @@ Miscellaneous Reads
 * *Tom's Crossing* by Mark Z. Danielewski
 * *Astor* by Anderson Cooper and Katherine Howe
 * ~~*Homegrown* by Jeffrey Toobin~~
+* *Mark Twain* by Ron Chernow
 
 Literature from Strand Quiz
 ---------------------------
