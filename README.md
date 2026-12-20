@@ -328,6 +328,7 @@ Miscellaneous Reads
 * *Astor* by Anderson Cooper and Katherine Howe
 * ~~*Homegrown* by Jeffrey Toobin~~
 * *Mark Twain* by Ron Chernow
+* *Not (Just) a Mage Lord Isekai 1* by Draith
 
 Literature from Strand Quiz
 ---------------------------
