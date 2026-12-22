@@ -1101,3 +1101,7 @@ Spaizzzer
 ---------
 * ~~*Regressor Sect Master* by Spaizzzer~~
 * ~~*Regressor Sect Master 2* by Spaizzzer~~
+
+Draith
+------
+* *Not (Just) a Mage Lord Isekai 1* by Draith
