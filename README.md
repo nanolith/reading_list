@@ -1108,3 +1108,4 @@ Draith
 * *Not (Just) a Mage Lord Isekai 1* by Draith
 * *Not (Just) a Mage Lord Isekai 2* by Draith
 * *Not (Just) a Mage Lord Isekai 3* by Draith
+* *Not (Just) a Mage Lord Isekai 4* by Draith
